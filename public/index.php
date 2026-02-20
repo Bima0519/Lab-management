@@ -1,0 +1,1 @@
+<?php header('Location: booking_cards.php'); exit; ?>
